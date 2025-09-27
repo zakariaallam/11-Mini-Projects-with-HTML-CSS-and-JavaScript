@@ -1,0 +1,47 @@
+*{
+    padding: 0px;
+    margin: 0px;
+}
+
+body{
+    height: 100vh;
+    background-color: aliceblue;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.btn{
+    padding: 20px 30px;
+    text-decoration: none;
+    border: none;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, .3);
+    background-color: rgb(228, 99, 226);
+    color: white;
+    cursor: pointer;
+    position: relative;
+    overflow: hidden;
+}
+
+span{
+    position: relative;
+    z-index: 1;
+}
+.btn::before{
+    content: "";
+    width: 20px;
+    height: 20px;
+    background-color: orange;
+    border-radius: 50%;
+    position: absolute;
+    left: var(--xleft);
+    top: var(--ytop);
+    transform: translate(-50%,-50%);
+    transition: 3s;
+}
+
+.btn:hover::before{
+    width: 400px;
+    height: 400px;
+}

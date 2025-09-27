@@ -1,0 +1,48 @@
+*{
+    padding: 0px;
+    margin: 0px;
+}
+.rock{
+    margin-top: 50px;
+    text-align: center;
+}
+.btn_choi button{
+    font-size: 40px;
+    margin: 15px 4px;
+    border: none;
+    border-radius: 2px;
+    padding: 4px 8px;
+}
+#rock{
+    background-color: red;
+}
+#paper{
+    background-color: rgb(43, 93, 231);
+}
+#scissor{
+    background-color: rgb(27, 174, 27);
+}
+p{
+    font-size: 20px;
+    margin-top: 10px;
+}
+#check_win{
+    margin-bottom:20px ;
+}
+span{
+    font-size: 22px;
+}
+#scor_player{
+    color: red;
+}
+#scor_computer{
+    color: rgb(26, 49, 222);
+}
+#scor_player::before{
+    content: "Your scor : ";
+    color: black;
+}
+#scor_computer::before{
+    content: "Computer scor : ";
+    color: black;
+}

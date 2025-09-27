@@ -1,0 +1,120 @@
+*{
+    padding: 0px;
+    margin: 0px;
+    font-family: sans-serif;
+}
+
+body{
+    background-color: rgb(230, 227, 227);
+}
+header{
+    margin: 40px 0px;
+    text-align: center;
+}
+header h1{
+   margin-bottom: 60px;
+}
+input{
+    width: 25%;
+    height: 30px;
+    border: none;
+    box-shadow: 0px 2px 6px rgba(0, 0, 0, .3);
+    position: relative;
+}
+.animation{
+    animation-name: erreur ;
+    animation-duration: 1s;
+    animation-timing-function: linear;
+}
+@keyframes erreur {
+    0%{
+      left: -4px;
+    }
+    40%{
+        left: 4px;
+    }
+    80%{
+        left: -2px;
+    }
+    100%{
+        left: 0px;
+    }
+}
+button{
+    padding: 8px 18px;
+    margin-left: 3px;
+    border: none;
+    border-radius: 5px;
+    background-color: rgb(41, 216, 41);
+    color: white;
+    cursor: pointer;
+}
+button:hover{
+    background-color: green;
+}
+
+.content{
+    width: 90%;
+    margin: 0px auto;
+    display: grid;
+    grid-template-columns: repeat(3,1fr) ;
+    justify-items: center;
+}
+
+.content div {
+    text-align: center;
+    box-shadow: 0 2px 2Px rgba(0, 0, 0, .3);
+    border-radius: 4px;
+    cursor: pointer;
+    overflow: hidden;
+    transition: .3s;
+    margin-bottom: 30px;
+}
+.content div img:hover{
+    transform: scale(1.04);
+}
+.content img{
+    width: 300px;
+    height: 200px;
+    object-fit: cover;
+}
+.content div a {
+    color: #333;
+    text-decoration: none;
+    display: block;
+    margin: 10px 10px;
+    padding: 10px 10px;
+    border-radius: 6px;
+}
+
+.content div a:hover{
+     background-color: #c5c2c2;
+}
+
+@media screen and (max-width : 1000px){
+    .content{
+    width: 90%;
+    margin: 0px auto;
+    display: grid;
+    grid-template-columns: repeat(2,1fr) ;
+    justify-items: center;
+}
+input{
+    width: 40%;
+}
+}
+
+@media screen and (max-width : 680px){
+    .content{
+    width: 90%;
+    margin: 0px auto;
+    display: grid;
+    grid-template-columns: repeat(1,1fr) ;
+    justify-items: center;
+}
+input{
+    width: 80%;
+    display: block;
+    margin: 5px auto;
+}
+}
